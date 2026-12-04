@@ -99,3 +99,4 @@ https://bestcf.pages.dev/yutian/all.txt
 https://raw.githubusercontent.com/Fiatnorm/OptiDomain-Pages/refs/heads/main/optimized_cf_ips.txt
 https://bestcf.pages.dev/tiancheng3/all.txt
 https://bestcf.pages.dev/tiancheng3/mini.txt
+https://bestcf.pages.dev/WARP/WARP-IPv6.txt
