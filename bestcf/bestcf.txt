@@ -97,3 +97,5 @@ https://raw.githubusercontent.com/Fiatnorm/OptiDomain-Pages/refs/heads/main/opti
 https://bestcf.pages.dev/tiancheng3/all.txt
 https://bestcf.pages.dev/tiancheng3/mini.txt
 https://bestcf.pages.dev/WARP/WARP-IPv6.txt
+https://raw.githubusercontent.com/wshdliu/cf-us-residential-edgetunnel/refs/heads/main/output/add.txt
+https://raw.githubusercontent.com/PAzzxb/cf-residential-ips/refs/heads/main/%E5%AE%B6%E5%AE%BD%E5%85%A5%E5%8F%A3_%E5%B7%B2%E9%AA%8C%E8%AF%8121.txt
