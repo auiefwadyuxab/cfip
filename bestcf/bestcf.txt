@@ -99,3 +99,4 @@ https://raw.githubusercontent.com/burylove-baby/cf-ips/refs/heads/main/asia.txt
 https://raw.githubusercontent.com/bigshark1024/cfip/refs/heads/main/best_ips.txt
 https://raw.githubusercontent.com/Romaluo/cf-ip/refs/heads/main/IP.txt
 https://raw.githubusercontent.com/xianyuyimu/cfip/refs/heads/main/results/ip.txt
+https://raw.githubusercontent.com/fnxa0524/best-cf/refs/heads/main/best-cf-ipv4.txt
